@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Lista de Contactos</title>
+    
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <div class="contact-manager">
+        
+        <h1>Lista de contactos</h1>
+
+        <div class="form-container">
+            
+            <form id="contact-form">
+                
+                <div class="form-group">
+                    <label for="name">Nombre</label>
+                    <input type="text" id="name" placeholder="Escribe el nombre">
+                </div>
+                
+                <div class="form-group">
+                    <label for="number">Numero</label>
+                    <input type="tel" id="number" placeholder="Escribe el número">
+                </div>
+                
+                <button type="submit" class="btn-create">CREAR</button>
+            </form>
+        </div>
+
+        <div id="contact-list">
+            
+            <div class="contact-item">
+                <div class="contact-details">
+                    <input type="text" value="Gabriel Garcia" readonly>
+                    <input type="tel" value="04141313131" readonly>
+                </div>
+                
+                <div class="contact-actions">
+                    <button class="btn-edit"><ion-icon name="create-outline"></ion-icon></button>
+                   <button class="btn-delete"><ion-icon name="close-outline"></ion-icon></button>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <div class="contact-details">
+                    <input type="text" value="Alejandro Garcia" readonly>
+                    <input type="tel" value="04141313131" readonly>
+                </div>
+                <div class="contact-actions">
+                    <button class="btn-edit"><ion-icon name="create-outline"></ion-icon></button>
+                    <button class="btn-delete"><ion-icon name="close-outline"></ion-icon></button>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <div class="contact-details">
+                    <input type="text" value="Jose Perez" readonly>
+                    <input type="tel" value="04141313131" readonly>
+                </div>
+                <div class="contact-actions">
+                    <button class="btn-edit"><ion-icon name="create-outline"></ion-icon></button>
+                    <button class="btn-delete"><ion-icon name="close-outline"></ion-icon></button>
+                </div>
+            </div>
+
+        </div> </div>
+     <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+        <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    </body>
+</html>
